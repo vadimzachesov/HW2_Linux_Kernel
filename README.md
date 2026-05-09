@@ -70,7 +70,7 @@ make -j$(nproc)
 
 1. Подготовьте структуру папок и скачайте статический BusyBox:
 ```bash
-mkdir -p root/bin
+mkdir -p root/{bin,dev,proc,sys,etc}
 wget [https://busybox.net/downloads/binaries/1.35.0-x86_64-linux-musl/busybox](https://busybox.net/downloads/binaries/1.35.0-x86_64-linux-musl/busybox) -O root/bin/busybox
 chmod +x root/bin/busybox
 cd root/bin && ln -s busybox sh && cd ../..
