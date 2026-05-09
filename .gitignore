@@ -1,0 +1,18 @@
+# Игнорируем всё, что породил компилятор
+*.o
+*.cmd
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
+vmlinux
+bzImage
+.config
+.config.old
+# Игнорируем папку с нашими тестами (если хочешь)
+root/
+initramfs.cpio.gz
+root/bin/busybox
+root/bin/sh
+root/bin/vtop_test
