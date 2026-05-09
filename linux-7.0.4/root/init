@@ -1,0 +1,15 @@
+#!/bin/sh
+
+/bin/busybox --install -s /bin
+
+# Монтируем виртуальные файловые системы (нужны для работы ядра)
+mount -t proc none /proc
+mount -t sysfs none /sys
+
+# Создаем базовые файлы устройств (нужны для работы консоли)
+mount -t devtmpfs devtmpfs /dev
+
+echo "--- Добро пожаловать в ядро 7.0.4 ---"
+
+# Запускаем shell
+/bin/sh

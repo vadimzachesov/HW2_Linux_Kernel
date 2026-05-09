@@ -11,8 +11,7 @@ bzImage
 .config
 .config.old
 # Игнорируем папку с нашими тестами (если хочешь)
-root/
 initramfs.cpio.gz
-root/bin/busybox
-root/bin/sh
-root/bin/vtop_test
+linux-7.0.4/root/bin/busybox
+linux-7.0.4/root/bin/sh
+linux-7.0.4/root/bin/vtop_test
